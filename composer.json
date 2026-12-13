@@ -1,6 +1,6 @@
 {
     "name": "microweber-templates/office",
-    "description": "Office \u2014 a thin child of the Base template.",
+    "description": "Office — a thin child of the Base template.",
     "type": "microweber-template",
     "authors": [
         {
@@ -16,11 +16,6 @@
         "child",
         "base"
     ],
-    "autoload": {
-        "psr-4": {
-            "Templates\\Office\\": ""
-        }
-    },
     "extra": {
         "preview_url": "https://templates.microweber.com/office/public"
     },
