@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/office/public"
+        "preview_url": "https://templates.microweber.com/office/public",
+        "target-dir": "Office"
     },
-    "target-dir": "Office"
+    "license": "MIT"
 }
