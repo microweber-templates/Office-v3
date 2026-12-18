@@ -1,6 +1,7 @@
 @extends('templates.base::layouts.master')
 
 @section('head')
+<link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mw-icons-mind/solid/style.css">
 <style>
     body.Office .navigation-holder,
     body.Office #footer-layout,
@@ -9,40 +10,41 @@
     .or a { text-decoration: none; }
     .or-header { background: #fff; position: sticky; top: 0; z-index: 6; }
     .or-bar { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 28px; position: relative; }
-    .or a.or-word { color: #292929; font-size: 28px; font-weight: 700; white-space: nowrap; }
-    .or-end { display: flex; align-items: center; gap: 8px; position: relative; }
+    .or a.or-word { color: rgb(0, 0, 0); font-size: 20px; font-weight: 400; white-space: nowrap; }
+    .or-end { display: flex; align-items: center; gap: 8px; }
     .or-nav { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
-    .or-nav a { color: #000; font-size: 16px; padding: 8px 12px; display: block; }
+    .or-nav a { color: #000; font-size: 16px; font-weight: 400; padding: 8px 16px; display: block; text-decoration: none; }
+    .or-nav a.or-home { font-weight: 700; text-decoration: underline; }
     .or a.or-go { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 197px; height: 52px; padding: 0 22px; background: rgb(41, 167, 68); color: #fff; border-radius: 100px; font-size: 20px; white-space: nowrap; }
     .or-burger { display: none; width: 25px; height: 25px; padding: 0; border: 0; background: transparent; color: #000; align-items: center; justify-content: center; }
     .or-burger span, .or-burger span:before, .or-burger span:after { display: block; width: 22px; height: 2px; background: currentColor; position: relative; }
     .or-burger span:before, .or-burger span:after { content: ""; position: absolute; left: 0; }
     .or-burger span:before { top: -7px; }
     .or-burger span:after { top: 7px; }
-    .or-hero { max-width: 1140px; margin: 0 auto; padding: 50px 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .or-hero { max-width: 1140px; margin: 0 auto; padding: 50px 20px; display: grid; grid-template-columns: minmax(0, 1fr) 388px; gap: 28px; align-items: center; }
     .or-hero video { width: 100%; max-width: 460px; height: auto; aspect-ratio: 16 / 9; background: #111; display: block; }
-    .or-hero-copy { max-width: 420px; }
-    .or-hero h1 { margin: 0 0 16px; font-size: 64px; font-weight: 700; color: rgb(0, 0, 0); line-height: 1.15; text-align: left; }
-    .or-hero h1 span { color: #2b2f62; }
+    .or-hero-copy { width: 388px; max-width: 388px; text-align: center; }
+    .or-hero h1 { margin: 0 0 16px; width: 388px; max-width: 100%; font-size: 64px; font-weight: 700; color: rgb(43, 47, 98); line-height: 1.15; text-align: left; }
+    .or-hero h1 span { color: rgb(43, 47, 98); }
     .or-hero p { margin: 0 0 22px; text-align: left; font-size: 16px; line-height: 1.5; }
     .or a.or-start { display: inline-flex; align-items: center; justify-content: center; background: #28a745; color: #fff; border-radius: 30px; font-size: 20px; padding: 0.9em 2em; }
     .or-features { max-width: 1140px; margin: 0 auto; padding: 40px 20px 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; text-align: center; }
-    .or-ico { width: 90px; height: 90px; margin: 0 auto 18px; color: #007bff; display: flex; align-items: center; justify-content: center; }
-    .or-ico svg { width: 72px; height: 72px; fill: currentColor; }
-    .or-features h5 { margin: 0 0 8px; font-size: 24px; font-weight: 500; color: #000; }
-    .or-features h5 span { color: #2b2f62; }
+    .or-ico { width: 80px; height: 80px; margin: 0 auto 18px; color: rgb(0, 123, 255); display: flex; align-items: center; justify-content: center; }
+    .or-ico i { font-family: "icomoon-solid"; font-size: 80px; line-height: 1; font-style: normal; font-weight: 400; display: block; }
+    .or-features h5 { margin: 0 auto 8px; max-width: 215px; font-size: 24px; font-weight: 700; color: rgb(43, 47, 98); }
+    .or-features h5 span { color: rgb(43, 47, 98); font-weight: 700; }
     .or-features p { margin: 0; font-size: 16px; line-height: 1.45; }
     .or-split { max-width: 1140px; margin: 0 auto; padding: 40px 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
     .or-split img { width: 100%; height: auto; display: block; }
-    .or-dash h2 { margin: 0 0 12px; font-size: 52px; font-weight: 500; color: rgb(0, 0, 0); line-height: 1.15; }
+    .or-dash h2 { margin: 0 0 12px; font-size: 52px; font-weight: 700; color: rgb(0, 0, 0); line-height: 1.15; }
     .or-dash h2 span { color: #2b2f62; }
     .or-dash p, .or-auto p, .or-contact p { margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
     .or-pills { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
     .or a.or-blue { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: rgb(0, 123, 255); color: #fff; border-radius: 100px; font-size: 20px; }
     .or-kicker { margin: 0 0 8px; color: #007bff; font-size: 16px; font-weight: 500; }
-    .or-auto h2 { margin: 0 0 16px; font-size: 52px; color: #2b2f62; font-weight: 500; }
+    .or-auto h2 { margin: 0 0 16px; font-size: 52px; color: #2b2f62; font-weight: 700; }
     .or-price { background: #f9f9f9; padding: 70px 20px; text-align: center; }
-    .or-price h2 { margin: 0 0 10px; font-size: 52px; font-weight: 500; color: rgb(0, 0, 0); }
+    .or-price h2 { margin: 0 0 10px; font-size: 52px; font-weight: 700; color: rgb(0, 0, 0); }
     .or-price h2 span { color: #2b2f62; }
     .or-plans { max-width: 1140px; margin: 28px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: left; }
     .or-plan { background: #fff; border-radius: 4px; padding: 28px 22px; }
@@ -52,7 +54,7 @@
     .or-plan ul { margin: 18px 0 22px; padding-left: 18px; }
     .or-plan li { margin: 14px 0; }
     .or-note { margin: 18px 0 0; }
-    .or-contact h3 { margin: 0 0 12px; font-size: 28px; color: #2b2f62; font-weight: 500; }
+    .or-contact h3 { margin: 0 0 12px; font-size: 44px; font-weight: 700; color: #2b2f62; line-height: 1.2; }
     .or-form { max-width: 1140px; margin: 0 auto; padding: 10px 20px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .or-form input { width: 100%; box-sizing: border-box; border: 1px solid #ced4da; border-radius: 4px; padding: 12px 14px; font: inherit; font-size: 16px; }
     .or-form button { grid-column: 1 / -1; background: #007bff; color: #fff; border: 0; border-radius: 100px; min-height: 52px; font-size: 20px; cursor: pointer; }
@@ -65,6 +67,8 @@
     .or-social a { color: rgb(41, 167, 68); display: inline-flex; }
     .or-social svg { width: 24px; height: 24px; fill: currentColor; }
     .or-credit { max-width: 1140px; margin: 28px auto 0; font-size: 14px; }
+    .or a.or-up { position: fixed; right: 30px; bottom: 70px; z-index: 30; width: 48px; height: 54px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; background: rgb(0, 123, 255); color: #fff; border-radius: 0; }
+    .or a.or-up span { width: 14px; height: 14px; border-top: 3px solid #fff; border-left: 3px solid #fff; transform: translateY(3px) rotate(45deg); display: block; }
     @media (max-width: 1024px) {
         .or-nav { display: none; }
         .or-burger { display: inline-flex; }
@@ -77,9 +81,16 @@
         .or-hero h1, .or-hero h1 span { font-size: 28px; }
         .or-dash h2, .or-auto h2, .or-price h2, .or-price h2 span { font-size: 32px; }
     }
+    @media (min-width: 1025px) {
+        .or-bar { padding: 10px 104px 10px 80px; }
+        .or-nav { position: absolute; left: 554px; top: 0; bottom: 0; margin: 0; align-items: center; }
+    }
     @media (max-width: 575px) {
         .or a.or-go { display: none; }
-        .or-bar { min-height: 70px; padding: 8px 16px; }
+        .or-bar { flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-height: 95px; padding: 10px 16px; }
+        .or-end { width: 100%; justify-content: center; gap: 0; }
+        .or-hero-copy, .or-hero h1 { width: 100%; max-width: none; }
+        .or a.or-start { display: inline-block; box-sizing: border-box; width: 225px; max-width: 100%; white-space: normal; text-align: center; padding: 16px 28px; line-height: 1.45; }
         .or-features, .or-form { grid-template-columns: 1fr; }
         .or-form button { grid-column: auto; }
     }
@@ -94,7 +105,7 @@
             <div class="or-end">
                 <nav aria-label="Primary">
                     <ul class="or-nav">
-                        <li><a href="#top">Home</a></li>
+                        <li><a class="or-home" href="#top">Home</a></li>
                         <li><a href="#features">Features</a></li>
                         <li><a href="#pricing">Pricing</a></li>
                         <li><a href="#contact">Contact</a></li>
@@ -109,7 +120,7 @@
     <section class="or-hero">
         <video controls autoplay muted playsinline poster="{{ template_asset('img/routine/kitchen-poster.jpg') }}?v=2" src="{{ template_asset('img/routine/office-routine.mp4') }}?v=2"></video>
         <div class="or-hero-copy">
-            <h1><span>Everyone will clean the coffee machine.</span></h1>
+            <h1><span>Everyone<br>will clean the coffee machine.</span></h1>
             <p>Ease the office chores and create a collaboration culture. Our app will distribute the tasks among your team evenly and notify them when their turn comes.</p>
             <a class="or-start" href="#pricing">Get Started for Free</a>
         </div>
@@ -117,22 +128,22 @@
 
     <section class="or-features" id="features">
         <article>
-            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 2h2l1 4h8l-1.2 6H9.2L7 2zm1.2 12h8.6l.6 3H8.4l-.2-3zM9 20a1.5 1.5 0 1 0 0.01 0zM16 20a1.5 1.5 0 1 0 0.01 0z"/></svg></div>
+            <div class="or-ico" aria-hidden="true"><i class="mw-micon-solid-Magic-Wand"></i></div>
             <h5><span>Automate Chores</span></h5>
             <p>Set it up once, and let things flow in the office.</p>
         </article>
         <article>
-            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h9l-2.5-2.5 1.4-1.4L20 8l-4.7 4.9-1.4-1.4L16 9H7V7zm10 10H8l2.5 2.5-1.4 1.4L4 16l4.7-4.9 1.4 1.4L8 15h9v2z"/></svg></div>
+            <div class="or-ico" aria-hidden="true"><i class="mw-micon-solid-Arrow-Around"></i></div>
             <h5>Exchange Tasks</h5>
             <p>Someone can not do it today, no problem, they can switch with another co-worker.</p>
         </article>
         <article>
-            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 11a3 3 0 1 0-0.01-6A3 3 0 0 0 8 11zm8 0a3 3 0 1 0-0.01-6A3 3 0 0 0 16 11zM3 19c.4-3 2.8-5 6-5h1c.5 0 1 .1 1.5.2-1.3 1-2 2.4-2.2 4.8H3zm8.2 0c.2-2.2 1.6-3.8 4.8-3.8 3.3 0 4.7 1.6 4.9 3.8h-9.7z"/></svg></div>
-            <h5>Team Collaboration</h5>
+            <div class="or-ico" aria-hidden="true"><i class="mw-micon-solid-People-onCloud"></i></div>
+            <h5>Team<br>Collaboration</h5>
             <p>Increase co-workers team-oriented skill on the fly.</p>
         </article>
         <article>
-            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a7 7 0 00-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1 1 12 7a2.5 2.5 0 0 1 0 5.5z"/></svg></div>
+            <div class="or-ico" aria-hidden="true"><i class="mw-micon-solid-Teacher"></i></div>
             <h5>On-time Reminders</h5>
             <p>We make sure co-worker is being reminded on time.</p>
         </article>
@@ -245,6 +256,7 @@
         </div>
         <p class="or-credit">© All Rights Reserved.</p>
     </footer>
+    <a class="or-up" href="#top" aria-label="Back to top"><span></span></a>
 </div>
 <script>
     document.querySelector('.or-burger').addEventListener('click', function () {
