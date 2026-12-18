@@ -5,172 +5,168 @@
     body.Office .navigation-holder,
     body.Office #footer-layout,
     body.Office .mw-powered-by { display: none !important; }
-    .routine { color: #243044; background: #f7f8fb; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
-    .routine h1, .routine h2, .routine h3, .routine p, .routine a, .routine li, .routine label, .routine button, .routine td, .routine th { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
-    .routine a { text-decoration: none; }
-    .routine-header { background: #fff; position: sticky; top: 0; z-index: 5; border-bottom: 1px solid #eef1f6; }
-    .routine-bar { max-width: 1080px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
-    .routine-wordmark { color: #1d2433; font-weight: 700; font-size: 22px; }
-    .routine-nav { display: flex; align-items: center; gap: 22px; list-style: none; margin: 0; padding: 0; }
-    .routine-nav a { color: #1d2433; font-size: 15px; }
-    .routine-nav a[aria-current="page"] { box-shadow: inset 0 -2px 0 #1d2433; padding-bottom: 4px; }
-    .routine-green { display: inline-block; background: #2fbe6a; color: #fff; border: 0; border-radius: 999px; padding: 12px 22px; font-weight: 700; }
-    .routine-green:hover { background: #249657; color: #fff; }
-    .routine-blue { display: inline-block; background: #2f6bff; color: #fff; border: 0; border-radius: 999px; padding: 10px 18px; font-weight: 700; }
-    .routine-hero { max-width: 1080px; margin: 0 auto; padding: 64px 20px 28px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 36px; align-items: center; }
-    .routine-hero h1 { color: #2c2a6b; font-size: 48px; line-height: 1.1; margin: 0 0 16px; }
-    .routine-hero p { color: #5c6b7a; margin: 0 0 22px; max-width: 460px; }
-    .routine-hero img { width: 100%; height: 280px; object-fit: cover; border-radius: 8px; }
-    .routine-features { max-width: 1080px; margin: 0 auto; padding: 28px 20px 12px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; text-align: center; }
-    .routine-icon { width: 42px; height: 42px; margin: 0 auto 10px; color: #2f6bff; }
-    .routine-features h3 { margin: 0 0 8px; font-size: 16px; color: #1d2433; }
-    .routine-features p { margin: 0; color: #5c6b7a; font-size: 14px; line-height: 1.45; }
-    .routine-dash { max-width: 1080px; margin: 0 auto; padding: 48px 20px; display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 28px; align-items: center; }
-    .routine-dash h2 { color: #2c2a6b; font-size: 40px; line-height: 1.1; margin: 0 0 12px; }
-    .routine-dash p { color: #5c6b7a; }
-    .routine-pills { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
-    .routine-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; font-size: 14px; }
-    .routine-table th, .routine-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #eef1f6; }
-    .routine-table th { color: #5c6b7a; font-weight: 600; }
-    .routine-table caption { text-align: left; font-weight: 700; padding: 12px; background: #fff; }
-    .routine-auto { max-width: 1080px; margin: 0 auto; padding: 12px 20px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
-    .routine-auto img { width: 100%; max-width: 420px; }
-    .routine-kicker { color: #2f6bff; margin: 0 0 6px; font-weight: 700; }
-    .routine-auto h2 { color: #2c2a6b; margin: 0 0 10px; font-size: 36px; }
-    .routine-price-wrap { background: #fff; padding: 56px 20px; text-align: center; }
-    .routine-price-wrap h2 { color: #2c2a6b; font-size: 36px; margin: 0 0 8px; }
-    .routine-plans { max-width: 980px; margin: 28px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; }
-    .routine-plan { background: #fff; border: 1px solid #e6ebf2; border-radius: 12px; padding: 22px; }
-    .routine-plan.is-pro { border: 2px dashed #2f6bff; }
-    .routine-plan h3 { color: #2f6bff; margin: 0 0 8px; }
-    .routine-plan .routine-amount { color: #1d2433; font-size: 32px; font-weight: 800; }
-    .routine-plan ul { margin: 14px 0 18px; padding-left: 18px; color: #3d4b5c; }
-    .routine-note { color: #5c6b7a; margin-top: 18px; }
-    .routine-contact { max-width: 1080px; margin: 0 auto; padding: 56px 20px 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
-    .routine-contact h2 { color: #2c2a6b; font-size: 36px; margin: 8px 0; }
-    .routine-fields { max-width: 1080px; margin: 0 auto; padding: 0 20px 48px; display: grid; grid-template-columns: 1fr 1fr auto; gap: 12px; }
-    .routine-fields input { border: 1px solid #d5dde6; border-radius: 999px; padding: 12px 16px; font: inherit; }
-    .routine-footer { background: #fff; border-top: 1px solid #eef1f6; padding: 28px 20px; }
-    .routine-footer-bar { max-width: 1080px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; }
-    .routine-footer ul { display: flex; gap: 14px; list-style: none; margin: 8px 0 0; padding: 0; }
-    .routine-footer a { color: #1d2433; }
-    .routine-copy { margin: 0; text-align: center; color: #6b7c88; padding: 12px; font-size: 13px; background: #f7f8fb; }
-    @media (max-width: 800px) {
-        .routine-bar, .routine-hero, .routine-features, .routine-dash, .routine-auto, .routine-plans, .routine-contact, .routine-fields, .routine-footer-bar { display: block; }
-        .routine-hero h1, .routine-dash h2 { font-size: 34px; }
-        .routine-features article, .routine-plan, .routine-fields input { margin-top: 12px; }
+    .or { color: #111; background: #fff; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .or a { text-decoration: none; }
+    .or-header { background: #fff; position: sticky; top: 0; z-index: 6; }
+    .or-bar { min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 28px; position: relative; }
+    .or a.or-word { color: #292929; font-size: 28px; font-weight: 700; white-space: nowrap; }
+    .or-end { display: flex; align-items: center; gap: 8px; position: relative; }
+    .or-nav { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
+    .or-nav a { color: #000; font-size: 16px; padding: 8px 12px; display: block; }
+    .or a.or-go { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 197px; height: 52px; padding: 0 22px; background: rgb(41, 167, 68); color: #fff; border-radius: 100px; font-size: 20px; white-space: nowrap; }
+    .or-burger { display: none; width: 25px; height: 25px; padding: 0; border: 0; background: transparent; color: #000; align-items: center; justify-content: center; }
+    .or-burger span, .or-burger span:before, .or-burger span:after { display: block; width: 22px; height: 2px; background: currentColor; position: relative; }
+    .or-burger span:before, .or-burger span:after { content: ""; position: absolute; left: 0; }
+    .or-burger span:before { top: -7px; }
+    .or-burger span:after { top: 7px; }
+    .or-hero { max-width: 1140px; margin: 0 auto; padding: 50px 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .or-hero video { width: 100%; max-width: 460px; height: auto; aspect-ratio: 16 / 9; background: #111; display: block; }
+    .or-hero-copy { max-width: 420px; }
+    .or-hero h1 { margin: 0 0 16px; font-size: 64px; font-weight: 700; color: rgb(0, 0, 0); line-height: 1.15; text-align: left; }
+    .or-hero h1 span { color: #2b2f62; }
+    .or-hero p { margin: 0 0 22px; text-align: left; font-size: 16px; line-height: 1.5; }
+    .or a.or-start { display: inline-flex; align-items: center; justify-content: center; background: #28a745; color: #fff; border-radius: 30px; font-size: 20px; padding: 0.9em 2em; }
+    .or-features { max-width: 1140px; margin: 0 auto; padding: 40px 20px 20px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; text-align: center; }
+    .or-ico { width: 90px; height: 90px; margin: 0 auto 18px; color: #007bff; display: flex; align-items: center; justify-content: center; }
+    .or-ico svg { width: 72px; height: 72px; fill: currentColor; }
+    .or-features h5 { margin: 0 0 8px; font-size: 24px; font-weight: 500; color: #000; }
+    .or-features h5 span { color: #2b2f62; }
+    .or-features p { margin: 0; font-size: 16px; line-height: 1.45; }
+    .or-split { max-width: 1140px; margin: 0 auto; padding: 40px 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .or-split img { width: 100%; height: auto; display: block; }
+    .or-dash h2 { margin: 0 0 12px; font-size: 52px; font-weight: 500; color: rgb(0, 0, 0); line-height: 1.15; }
+    .or-dash h2 span { color: #2b2f62; }
+    .or-dash p, .or-auto p, .or-contact p { margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
+    .or-pills { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+    .or a.or-blue { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; background: rgb(0, 123, 255); color: #fff; border-radius: 100px; font-size: 20px; }
+    .or-kicker { margin: 0 0 8px; color: #007bff; font-size: 16px; font-weight: 500; }
+    .or-auto h2 { margin: 0 0 16px; font-size: 52px; color: #2b2f62; font-weight: 500; }
+    .or-price { background: #f9f9f9; padding: 70px 20px; text-align: center; }
+    .or-price h2 { margin: 0 0 10px; font-size: 52px; font-weight: 500; color: rgb(0, 0, 0); }
+    .or-price h2 span { color: #2b2f62; }
+    .or-plans { max-width: 1140px; margin: 28px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: left; }
+    .or-plan { background: #fff; border-radius: 4px; padding: 28px 22px; }
+    .or-plan h3 { margin: 0 0 10px; color: #007bff; font-size: 20px; }
+    .or-amount { font-size: 40px; font-weight: 500; line-height: 1.1; }
+    .or-amount small { font-size: 24px; font-weight: 500; }
+    .or-plan ul { margin: 18px 0 22px; padding-left: 18px; }
+    .or-plan li { margin: 14px 0; }
+    .or-note { margin: 18px 0 0; }
+    .or-contact h3 { margin: 0 0 12px; font-size: 28px; color: #2b2f62; font-weight: 500; }
+    .or-form { max-width: 1140px; margin: 0 auto; padding: 10px 20px 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .or-form input { width: 100%; box-sizing: border-box; border: 1px solid #ced4da; border-radius: 4px; padding: 12px 14px; font: inherit; font-size: 16px; }
+    .or-form button { grid-column: 1 / -1; background: #007bff; color: #fff; border: 0; border-radius: 100px; min-height: 52px; font-size: 20px; cursor: pointer; }
+    .or-footer { background: rgb(48, 54, 104); color: #fff; padding: 50px 28px 16px; }
+    .or-footer-row { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px; }
+    .or a.or-footer-word { color: #fff; font-size: 24px; font-weight: 500; }
+    .or-footer p { margin: 12px 0; line-height: 1.5; }
+    .or-footer small { display: block; margin-top: 12px; }
+    .or-social { display: flex; gap: 12px; }
+    .or-social a { color: rgb(41, 167, 68); display: inline-flex; }
+    .or-social svg { width: 24px; height: 24px; fill: currentColor; }
+    .or-credit { max-width: 1140px; margin: 28px auto 0; font-size: 14px; }
+    @media (max-width: 1024px) {
+        .or-nav { display: none; }
+        .or-burger { display: inline-flex; }
+        .or-header.is-open .or-nav { display: flex; flex-direction: column; align-items: flex-start; position: absolute; right: 0; top: 100%; background: #fff; min-width: 180px; padding: 8px 0; box-shadow: 0 8px 24px rgba(0,0,0,.12); z-index: 7; }
+        .or-hero, .or-split, .or-plans, .or-footer-row { grid-template-columns: 1fr; }
+        .or-hero-copy { max-width: none; }
+        .or-features { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+        .or-hero h1, .or-hero h1 span { font-size: 28px; }
+        .or-dash h2, .or-auto h2, .or-price h2, .or-price h2 span { font-size: 32px; }
+    }
+    @media (max-width: 575px) {
+        .or a.or-go { display: none; }
+        .or-bar { min-height: 70px; padding: 8px 16px; }
+        .or-features, .or-form { grid-template-columns: 1fr; }
+        .or-form button { grid-column: auto; }
     }
 </style>
 @endsection
 
 @section('content')
-<div class="routine" id="top">
-    <header class="routine-header">
-        <div class="routine-bar">
-            <a class="routine-wordmark" href="#top">Office Routine</a>
-            <nav aria-label="Primary">
-                <ul class="routine-nav">
-                    <li><a href="#top" aria-current="page">Home</a></li>
-                    <li><a href="#features">Features</a></li>
-                    <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a class="routine-green" href="#pricing">Go Premium</a></li>
-                </ul>
-            </nav>
+<div class="or" id="top">
+    <header class="or-header">
+        <div class="or-bar">
+            <a class="or-word" href="#top">Office Routine</a>
+            <div class="or-end">
+                <nav aria-label="Primary">
+                    <ul class="or-nav">
+                        <li><a href="#top">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <a class="or-go" href="#pricing">Go Premium</a>
+                <button class="or-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+            </div>
         </div>
     </header>
 
-    <section class="routine-hero">
-        <div>
-            <h1>Everyone will clean the coffee machine.</h1>
+    <section class="or-hero">
+        <video controls autoplay muted playsinline poster="{{ template_asset('img/routine/kitchen-poster.jpg') }}?v=2" src="{{ template_asset('img/routine/office-routine.mp4') }}?v=2"></video>
+        <div class="or-hero-copy">
+            <h1><span>Everyone will clean the coffee machine.</span></h1>
             <p>Ease the office chores and create a collaboration culture. Our app will distribute the tasks among your team evenly and notify them when their turn comes.</p>
-            <a class="routine-green" href="#pricing">Get Started for Free</a>
+            <a class="or-start" href="#pricing">Get Started for Free</a>
         </div>
-        <img src="{{ template_asset('img/routine/kitchen.jpg') }}" alt="Cartoon of an office worker washing a mug in the kitchen">
     </section>
 
-    <section class="routine-features" id="features">
+    <section class="or-features" id="features">
         <article>
-            <svg class="routine-icon" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 4l3.2 10.2L38 16l-8.2 6.4L32.6 34 24 27.8 15.4 34l2.8-11.6L10 16l10.8-1.8z"/></svg>
-            <h3>Automate Chores</h3>
+            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 2h2l1 4h8l-1.2 6H9.2L7 2zm1.2 12h8.6l.6 3H8.4l-.2-3zM9 20a1.5 1.5 0 1 0 0.01 0zM16 20a1.5 1.5 0 1 0 0.01 0z"/></svg></div>
+            <h5><span>Automate Chores</span></h5>
             <p>Set it up once, and let things flow in the office.</p>
         </article>
         <article>
-            <svg class="routine-icon" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M10 16h18l-5-5 3-3 11 11-11 11-3-3 5-5H10v-6zm28 16H20l5 5-3 3L11 29l11-11 3 3-5 5h18v6z"/></svg>
-            <h3>Exchange Tasks</h3>
+            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7h9l-2.5-2.5 1.4-1.4L20 8l-4.7 4.9-1.4-1.4L16 9H7V7zm10 10H8l2.5 2.5-1.4 1.4L4 16l4.7-4.9 1.4 1.4L8 15h9v2z"/></svg></div>
+            <h5>Exchange Tasks</h5>
             <p>Someone can not do it today, no problem, they can switch with another co-worker.</p>
         </article>
         <article>
-            <svg class="routine-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="16" r="6" fill="currentColor"/><circle cx="32" cy="16" r="6" fill="currentColor"/><path fill="currentColor" d="M6 36c1-8 7-12 14-12h8c7 0 13 4 14 12v4H6v-4z"/></svg>
-            <h3>Team Collaboration</h3>
+            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 11a3 3 0 1 0-0.01-6A3 3 0 0 0 8 11zm8 0a3 3 0 1 0-0.01-6A3 3 0 0 0 16 11zM3 19c.4-3 2.8-5 6-5h1c.5 0 1 .1 1.5.2-1.3 1-2 2.4-2.2 4.8H3zm8.2 0c.2-2.2 1.6-3.8 4.8-3.8 3.3 0 4.7 1.6 4.9 3.8h-9.7z"/></svg></div>
+            <h5>Team Collaboration</h5>
             <p>Increase co-workers team-oriented skill on the fly.</p>
         </article>
         <article>
-            <svg class="routine-icon" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 6a12 12 0 00-12 12c0 8 12 22 12 22s12-14 12-22A12 12 0 0024 6zm0 16a4 4 0 110-8 4 4 0 010 8z"/></svg>
-            <h3>On-Time Reminders</h3>
+            <div class="or-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a7 7 0 00-7 7c0 5 7 11 7 11s7-6 7-11a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1 1 12 7a2.5 2.5 0 0 1 0 5.5z"/></svg></div>
+            <h5>On-time Reminders</h5>
             <p>We make sure co-worker is being reminded on time.</p>
         </article>
     </section>
 
-    <section class="routine-dash" id="dashboard">
+    <section class="or-split or-dash" id="dashboard">
         <div>
-            <h2>Dashboard to manage everything</h2>
-            <p>Office routine needs to be setup once, but if you want to intervente, we got you covered.</p>
-            <div class="routine-pills">
-                <a class="routine-blue" href="#dashboard">Your Tasks Managment</a>
-                <a class="routine-blue" href="#dashboard">Calendars Managment</a>
+            <h2><span>Dashboard to <br>manage <br>everything</span></h2>
+            <p>Office routine needs to be setup once, <br>but if you want to intervente, we got you covered.</p>
+            <div class="or-pills">
+                <a class="or-blue" href="#dashboard">Your Tasks Managment</a>
+                <a class="or-blue" href="#dashboard">Calendars Managment</a>
             </div>
         </div>
-        <table class="routine-table">
-            <caption>Upcoming Tasks Assignments</caption>
-            <thead>
-                <tr>
-                    <th>Assignee</th>
-                    <th>Period</th>
-                    <th>Due</th>
-                    <th>Tasks</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Kitchen duty</td>
-                    <td>Fortnight</td>
-                    <td>10 hours</td>
-                    <td>cleaning the coffee machine</td>
-                </tr>
-                <tr>
-                    <td>Dish team</td>
-                    <td>Week</td>
-                    <td>10 hours</td>
-                    <td>doing the dishwasher</td>
-                </tr>
-                <tr>
-                    <td>Floor duty</td>
-                    <td>Day</td>
-                    <td>10 hours</td>
-                    <td>cleaning the coffee machine</td>
-                </tr>
-            </tbody>
-        </table>
+        <img src="{{ template_asset('img/routine/screen-01.png') }}?v=2" alt="Dashboard screen">
     </section>
 
-    <section class="routine-auto">
-        <img src="{{ template_asset('img/routine/robot.jpg') }}" alt="Blue block robot standing by a brick wall">
+    <section class="or-split or-auto">
+        <img src="{{ template_asset('img/routine/screenshot-1.png') }}?v=2" alt="Automated tasks screen">
         <div>
-            <p class="routine-kicker">Advice looking</p>
+            <p class="or-kicker">Advice looking</p>
             <h2>Automated</h2>
             <p>Set up the app once and then let it make its magic.The app will take care of the reccuring tasks, assigning them, notify employees and sync the new employees automatically, you do not need to add them.</p>
-            <a class="routine-blue" href="#pricing">View Our Pricing and Start Now</a>
+            <a class="or-blue" href="#pricing">View Our Pricing and Start Now</a>
         </div>
     </section>
 
-    <section class="routine-price-wrap" id="pricing">
-        <h2>Go Premium. Be Happy</h2>
+    <section class="or-price" id="pricing">
+        <h2><span>Go Premium. Be Happy</span></h2>
         <p>Check our service for free and switch to a paid plan to have access to all the extras and new things.</p>
-        <div class="routine-plans">
-            <article class="routine-plan">
+        <div class="or-plans">
+            <article class="or-plan">
                 <h3>Start Free</h3>
-                <div class="routine-amount">Free</div>
+                <div class="or-amount">Free</div>
                 <ul>
                     <li>20 User Tasks</li>
                     <li>5 GB of Store</li>
@@ -178,11 +174,11 @@
                     <li>Free Email Support</li>
                     <li>Security Suite</li>
                 </ul>
-                <a class="routine-blue" href="#contact">Get Started</a>
+                <a class="or-blue" href="#contact">Get Started</a>
             </article>
-            <article class="routine-plan is-pro">
+            <article class="or-plan">
                 <h3>Switch to Pro</h3>
-                <div class="routine-amount">$39<span style="font-size:16px;font-weight:600;">/monthly</span></div>
+                <div class="or-amount"><small>$</small>39<small>/monthly</small></div>
                 <ul>
                     <li>Unlimited Tasks</li>
                     <li>10 GB of Store</li>
@@ -190,11 +186,11 @@
                     <li>Free Email Support</li>
                     <li>Security Suite</li>
                 </ul>
-                <a class="routine-blue" href="#contact">Go Pro</a>
+                <a class="or-blue" href="#contact">Go Pro</a>
             </article>
-            <article class="routine-plan">
+            <article class="or-plan">
                 <h3>Popular</h3>
-                <div class="routine-amount">$19<span style="font-size:16px;font-weight:600;">/monthly</span></div>
+                <div class="or-amount"><small>$</small>19<small>/monthly</small></div>
                 <ul>
                     <li>Unlimited Tasks</li>
                     <li>10 GB of Store</li>
@@ -202,40 +198,58 @@
                     <li>Free Email Support</li>
                     <li>Security Suite</li>
                 </ul>
-                <a class="routine-blue" href="#contact">Start Popular</a>
+                <a class="or-blue" href="#contact">Start Popular</a>
             </article>
         </div>
-        <p class="routine-note"><strong>Note!</strong> Price may vary from location to location due to local taxation laws and other things.</p>
+        <p class="or-note"><strong>Note!</strong> Price may vary from location to location due to local taxation laws and other things.</p>
     </section>
 
-    <section class="routine-contact" id="contact">
+    <section class="or-split or-contact" id="contact">
         <div>
-            <p class="routine-kicker">Contact</p>
-            <h2>Questions? Get in Touch.</h2>
+            <p class="or-kicker">Contact</p>
+            <h3>Questions? Get in Touch.</h3>
             <p>We will be happy to answer your questions. Send us email and we will answer to your shortly.</p>
         </div>
-        <img src="{{ template_asset('img/routine/team.jpg') }}" alt="Three coworkers around a blank board">
+        <img src="{{ template_asset('img/routine/contact-header-img.png') }}?v=2" alt="Contact illustration">
     </section>
-    <form class="routine-fields" action="#contact" method="get">
-        <label class="routine-sr">First Name<input name="name" placeholder="First Name"></label>
-        <label class="routine-sr">Email<input type="email" name="email" placeholder="Email"></label>
-        <button class="routine-blue" type="submit">Send Message</button>
+    <form class="or-form" action="#contact" method="get">
+        <input type="text" name="name" placeholder="Name" aria-label="Name">
+        <input type="email" name="email" placeholder="Email" aria-label="Email">
+        <button type="submit">Join</button>
     </form>
 
-    <footer class="routine-footer">
-        <div class="routine-footer-bar">
+    <footer class="or-footer">
+        <div class="or-footer-row">
             <div>
-                <strong>Office Routine</strong>
-                <p>Office recurring tasks made simple.</p>
+                <a class="or-footer-word" href="#top">Office Routine</a>
+                <p>Office recurring tasks made simple.<br>Ease the office chores and create<br>a collaboration culture.</p>
             </div>
-            <ul>
-                <li><a href="#top">Home</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div>
+                <small>Phone</small>
+                <p>123-456-7890</p>
+                <small>Email</small>
+                <p>mail@yourcompany.com</p>
+                <p>Social</p>
+                <div class="or-social">
+                    <a href="https://facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
+                    <a href="https://twitter.com/" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M20 7.5c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2.1.8A3.3 3.3 0 0 0 12 9.6c0 .3 0 .5.1.8-2.7-.1-5.1-1.4-6.7-3.4-.3.5-.4 1-.4 1.6 0 1.1.6 2.1 1.5 2.7-.5 0-1-.2-1.5-.4 0 1.6 1.1 2.9 2.6 3.2-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.3A6.6 6.6 0 0 1 4 17.6 9.3 9.3 0 0 0 9 19c6 0 9.3-5 9.3-9.3v-.4c.6-.5 1.2-1 1.7-1.8z"/></svg></a>
+                    <a href="https://linkedin.com/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.5 9H4V20h2.5V9zM5.2 4C4.3 4 3.6 4.7 3.6 5.5S4.3 7 5.2 7 6.9 6.3 6.9 5.5 6.2 4 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.6-2-2.6-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H11V9h2.4v1.5c.4-.7 1.4-1.8 3.3-1.8 2.4 0 4.3 1.6 4.3 5.1V20z"/></svg></a>
+                </div>
+            </div>
+            <div>
+                <small>California</small>
+                <p>21 Lebsack Harbor Apt. 276 Palo Alto, CA</p>
+                <small>New York</small>
+                <p>74 Howell Islands Suite 834 Rochester, NY</p>
+            </div>
         </div>
+        <p class="or-credit">© All Rights Reserved.</p>
     </footer>
-    <p class="routine-copy">© All Rights Reserved. Office Routine</p>
 </div>
+<script>
+    document.querySelector('.or-burger').addEventListener('click', function () {
+        var open = document.querySelector('.or-header').classList.toggle('is-open');
+        this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+</script>
 @endsection
