@@ -115,6 +115,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="or" id="top">
     <header class="or-header">
         <div class="or-bar">
@@ -317,4 +318,5 @@
 })();
 </script>
 
+</div>
 @endsection
